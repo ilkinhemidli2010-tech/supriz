@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#21131f">
+<title>Kiçik bir sürpriz 🌹</title>
+<meta name="claude:search" content="Animasiyalı sürpriz səhifəsi: düşən gül ləçəkləri, açılan hədiyyə qutusu, şifrə ilə açılan təbrik mesajı və yumşaq fon musiqisi. Tünd çəhrayı tonlarda romantik kart görünüşü.">
+<style>
+:root{--bg:#21131f;--rose:#f4a9c2;--cream:#fff1e9;--gold:#f5d9ad}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;color:var(--cream);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(ellipse at 50% 18%,#583044 0,#321d2c 42%,#170f19 100%);overflow-x:hidden}
+button{font:inherit}
+.page{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:28px 18px;position:relative;isolation:isolate}
+.glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 45%,#f7a9c21a,transparent 48%);z-index:-1}
+.petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.petal{position:absolute;top:-12vh;width:13px;height:19px;border-radius:90% 10% 90% 10%;background:linear-gradient(135deg,#ffd9e5,#d96d94);opacity:.78;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--drift),115vh,0) rotate(760deg);opacity:.12}}
+.card{width:min(100%,440px);text-align:center;position:relative;z-index:1;padding:34px 23px 30px;border:1px solid #f3c5d333;border-radius:28px;background:linear-gradient(145deg,#ffffff0e,#ffffff05);box-shadow:0 20px 70px #09060b80;backdrop-filter:blur(8px)}
+.eyebrow{font:11px/1.4 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#efb5c9}
+h1{font-size:clamp(32px,9vw,43px);font-weight:normal;line-height:1.12;margin:13px 0;color:#fff0eb}
+.sub{font-size:16px;line-height:1.65;color:#e9cbd5;margin:0 auto 22px;max-width:310px}
+.flower{width:150px;height:150px;margin:0 auto 16px;filter:drop-shadow(0 8px 18px #f09ab544);animation:sway 5s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(4deg) translateY(-4px)}}
+.btn{border:1px solid #f4c5d6a8;color:#321d2c;background:linear-gradient(135deg,#ffdce7,#e99bb7);padding:14px 23px;border-radius:999px;min-width:190px;font:600 14px Arial,sans-serif;letter-spacing:.3px;box-shadow:0 8px 25px #e78cab33;cursor:pointer;transition:transform .2s,filter .2s}
+.btn:active{transform:scale(.97)}
+.music{position:fixed;z-index:5;top:15px;right:15px;border:1px solid #f5cddd55;background:#281a29cc;color:#ffe7ef;border-radius:99px;padding:10px 13px;font:12px Arial,sans-serif;backdrop-filter:blur(8px)}
+.small{font:11px Arial,sans-serif;color:#d7afbf;margin-top:17px}
+.hidden{display:none}
+.gift-wrap{width:170px;height:150px;margin:10px auto 18px;position:relative;display:flex;align-items:flex-end;justify-content:center;filter:drop-shadow(0 12px 20px #ed8db544)}
+.gift-box{position:relative;width:126px;height:86px;border-radius:8px 8px 13px 13px;background:linear-gradient(135deg,#c94f78,#8d2e55);border:2px solid #f5c5d5;box-shadow:inset 0 0 0 4px #ffffff12}
+.gift-box:before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);height:100%;width:18px;background:linear-gradient(90deg,#f8dba5,#fff0c9,#d9a75f)}
+.gift-box:after{content:"";position:absolute;left:-8px;right:-8px;top:-13px;height:19px;border-radius:6px;background:linear-gradient(135deg,#e98aaa,#b84470);border:2px solid #f7d2dd}
+.gift-lid{position:absolute;z-index:2;left:14px;top:25px;width:142px;height:25px;border-radius:7px;background:linear-gradient(135deg,#f1a9bf,#bf4e78);border:2px solid #ffe0e9;transform-origin:12px 100%;transition:transform .85s cubic-bezier(.2,.8,.2,1)}
+.gift-lid:before{content:"";position:absolute;left:50%;top:-16px;transform:translateX(-50%);height:39px;width:17px;background:linear-gradient(90deg,#f8dba5,#fff0c9,#d9a75f);border-radius:4px}
+.gift-bow{position:absolute;z-index:3;left:50%;top:3px;transform:translateX(-50%);width:66px;height:31px}
+.gift-bow:before,.gift-bow:after{content:"";position:absolute;top:0;width:32px;height:22px;border:5px solid #f7dba5;border-radius:90% 10% 90% 10%}
+.gift-bow:before{left:0;transform:rotate(25deg)}.gift-bow:after{right:0;transform:scaleX(-1) rotate(25deg)}
+.gift-sparkle{position:absolute;color:#ffe9b5;font-size:20px;animation:twinkle 1.4s ease-in-out infinite alternate}
+.gift-sparkle.one{left:5px;top:32px}.gift-sparkle.two{right:3px;top:57px;animation-delay:.5s}
+.gift-wrap.opened .gift-lid{transform:translate(-8px,-53px) rotate(-24deg)}
+.gift-wrap.opened .gift-bow{transform:translate(-50%,-53px) rotate(-24deg);transition:transform .85s}
+@keyframes twinkle{to{opacity:.25;transform:scale(.65) rotate(25deg)}}
+@keyframes bob{50%{transform:translateY(-5px)}} 
+.reveal{opacity:0;transform:translateY(15px) scale(.96);pointer-events:none;transition:opacity .55s ease,transform .55s ease}
+.reveal.visible{opacity:1;transform:none;pointer-events:auto}
+.choice{animation:choiceIn .6s both}
+.choice:nth-child(2){animation-delay:.14s}
+@keyframes choiceIn{from{opacity:0;transform:translateY(18px) scale(.94)}to{opacity:1;transform:none}}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}
+.choice{border:1px solid #f1bfd455;background:#ffffff0c;color:#fff0eb;padding:17px 8px;border-radius:18px;cursor:pointer;transition:.2s}
+.choice:active{transform:scale(.97)}
+.choice span{display:block;font-size:28px;margin-bottom:8px}
+.choice b{font-size:17px;font-weight:normal}
+.message{font-size:18px;line-height:1.8;color:#fff0eb;margin:18px 0 24px;white-space:pre-line}
+.back{background:transparent;border:0;color:#efb5c9;text-decoration:underline;text-underline-offset:4px;padding:12px;cursor:pointer;font-size:14px}
+.fade{animation:fade .65s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="glow"></div><div class="petals" id="petals"></div>
+<button class="music" id="musicBtn" aria-label="Musiqini aç">♫ Musiqini aç</button>
+<main class="page">
+<section class="card fade" id="intro">
+  <div class="eyebrow">Sizin üçün hazırlanıb</div>
+  <svg class="flower" viewBox="0 0 180 180" aria-label="Yabanı qızılgül" role="img">
+    <path d="M88 102 C92 124 80 143 70 163 M89 125 C105 130 116 141 119 153" fill="none" stroke="#78936b" stroke-width="4" stroke-linecap="round"/>
+    <path d="M79 137 C54 120 43 143 68 151 C80 153 84 145 79 137 M105 139 C126 119 143 140 119 151 C108 153 103 147 105 139" fill="#78936b" stroke="#9bb18a" stroke-width="1.5"/>
+    <g transform="translate(90 78)">
+      <ellipse rx="18" ry="37" cy="-25" fill="#f7bfd0" transform="rotate(0)"/>
+      <ellipse rx="18" ry="37" cy="-25" fill="#ee9fb8" transform="rotate(72)"/>
+      <ellipse rx="18" ry="37" cy="-25" fill="#f8c7d5" transform="rotate(144)"/>
+      <ellipse rx="18" ry="37" cy="-25" fill="#e98eac" transform="rotate(216)"/>
+      <ellipse rx="18" ry="37" cy="-25" fill="#f5b5c9" transform="rotate(288)"/>
+      <circle r="13" fill="#e8bd65"/>
+      <g fill="#a66a36"><circle cx="-4" cy="-2" r="1.7"/><circle cx="4" cy="-5" r="1.5"/><circle cx="5" cy="4" r="1.7"/><circle cx="-4" cy="5" r="1.4"/><circle cx="0" cy="0" r="1.6"/></g>
+    </g>
+    <g fill="#f7c0d1"><circle cx="37" cy="45" r="4"/><circle cx="139" cy="49" r="3"/><circle cx="131" cy="92" r="2.5"/></g>
+  </svg>
+  <h1>Kiçik bir<br>sürpriz 🌸</h1>
+  <button class="btn" id="openGift">Sürprizi aç</button>
+</section>
+
+<section class="card hidden" id="giftScreen">
+  <div class="eyebrow">Sənin üçün bir seçim var</div>
+  <div class="gift-wrap" id="giftWrap" aria-label="Açılan bəzəkli sürpriz qutusu">
+    <span class="gift-sparkle one">✧</span><span class="gift-sparkle two">✦</span>
+    <div class="gift-box"></div><div class="gift-lid"></div><div class="gift-bow"></div>
+  </div>
+  <h1>Bir az sehr... ✨</h1>
+  <p class="sub" id="giftHint">Qutunu aç, içindəki sürpriz səni gözləyir.</p>
+  <button class="btn" id="unwrapGift">Qutunu aç 🎀</button>
+  <div class="choices reveal" id="choices">
+    <button class="choice" data-person="nezrin"><span>🌷</span><b>Nəzrin</b></button>
+    <button class="choice" data-person="sevinc"><span>🌸</span><b>Sevinc</b></button>
+  </div>
+</section>
+
+<section class="card hidden" id="messageScreen" aria-live="polite">
+  <div class="eyebrow">Sənin üçün, özəl olaraq</div>
+  <div class="gift" id="flowerIcon" aria-hidden="true">💐</div>
+  <h1 id="messageTitle">Nəzrin</h1>
+  <div id="pinArea">
+    <p class="sub" id="pinPrompt">Mesajı açmaq üçün şifrəni daxil et.</p>
+    <input id="pinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="Şifrə" aria-label="Şifrə" style="width:min(100%,240px);padding:14px 16px;border-radius:14px;border:1px solid #f1bfd477;background:#ffffff12;color:#fff0eb;text-align:center;font:18px Arial;letter-spacing:4px;outline:none">
+    <p class="small hidden" id="pinError" style="color:#ffc0ce">Şifrə düzgün deyil. Yenidən yoxla.</p>
+    <div style="margin-top:16px"><button class="btn" id="unlockMessage">Aç</button></div>
+  </div>
+  <p class="message hidden" id="messageText"></p>
+  <button class="back" id="goBack">← Geri qayıt</button>
+</section>
+</main>
+<script>
+const petals=document.getElementById('petals');
+for(let i=0;i<15;i++){const s=document.createElement('span');s.textContent=['✧','·','✦'][i%3];s.style.cssText=`position:absolute;left:${Math.random()*100}%;top:${Math.random()*100}%;color:#ffe3ee;opacity:.45;font-size:${10+Math.random()*13}px;animation:twinkle ${2+Math.random()*3}s ease-in-out infinite alternate;animation-delay:${Math.random()*3}s`;petals.appendChild(s)}
+for(let i=0;i<38;i++){const p=document.createElement('i');p.className='petal';p.style.left=Math.random()*100+'%';p.style.animationDuration=(7+Math.random()*13)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.setProperty('--drift',(Math.random()*160-80)+'px');p.style.transform='rotate('+(Math.random()*180)+'deg)';petals.appendChild(p)}
+const screens=['intro','giftScreen','messageScreen'].map(id=>document.getElementById(id));
+function show(index){screens.forEach((s,i)=>{s.classList.toggle('hidden',i!==index);if(i===index){s.classList.remove('fade');void s.offsetWidth;s.classList.add('fade')}})}
+document.getElementById('openGift').addEventListener('click',()=>{
+ show(1);
+ document.getElementById('choices').classList.remove('visible');
+ document.getElementById('giftWrap').classList.remove('opened');
+ document.getElementById('giftHint').textContent='Qutunu aç, içindəki sürpriz səni gözləyir.';
+ document.getElementById('unwrapGift').classList.remove('hidden');
+});
+const messages={
+ nezrin:'Əgər xətrinə dəydimsə, yenidən üzürlü say. Sadəcə yaxşılığın üçün dedim. Yeni ilin də mübarək! Yeni ilin uğurlu və istədiyin tərzdə olsun. 🌷',
+ sevinc:'Yeni ilin mübarək! Həyatında nə arzun varsa, xeyirlisi ilə reallaşsın. Yeni ilin uğurlu olsun. 🌸'
+};
+document.getElementById('unwrapGift').addEventListener('click',()=>{
+ const wrap=document.getElementById('giftWrap');
+ wrap.classList.add('opened');
+ document.getElementById('giftHint').textContent='';
+ document.getElementById('unwrapGift').classList.add('hidden');
+ setTimeout(()=>document.getElementById('choices').classList.add('visible'),650);
+});
+let selectedPerson=null;
+document.querySelectorAll('.choice').forEach(btn=>btn.addEventListener('click',()=>{
+ selectedPerson=btn.dataset.person;
+ document.getElementById('messageTitle').textContent=selectedPerson==='nezrin'?'Nəzrin':'Sevinc';
+ document.getElementById('flowerIcon').textContent=selectedPerson==='nezrin'?'🌷':'🌸';
+ document.getElementById('pinInput').value='';
+ document.getElementById('pinError').classList.add('hidden');
+ document.getElementById('pinArea').classList.remove('hidden');
+ document.getElementById('messageText').classList.add('hidden');
+ document.getElementById('goBack').classList.remove('hidden');
+ show(2);
+}));
+document.getElementById('unlockMessage').addEventListener('click',()=>{
+ const expected=selectedPerson==='nezrin'?'4404264':'2810202';
+ if(document.getElementById('pinInput').value===expected){
+  document.getElementById('pinArea').classList.add('hidden');
+  document.getElementById('messageText').textContent=messages[selectedPerson];
+  document.getElementById('messageText').classList.remove('hidden');
+ }else{
+  document.getElementById('pinError').classList.remove('hidden');
+ }
+});
+document.getElementById('pinInput').addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('unlockMessage').click()});
+document.getElementById('goBack').addEventListener('click',()=>show(1));
+
+// Original, gentle waltz-like ambient melody made with Web Audio (no external track).
+let audioCtx=null,playing=false,gain=null,sequenceTimer=null,noteIndex=0,activeNodes=[];
+const melody=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,587.33,659.25,783.99];
+const bass=[130.81,164.81,196.00,164.81];
+function startMusic(){
+ const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+ audioCtx=audioCtx||new AC();audioCtx.resume();
+ gain=audioCtx.createGain();gain.gain.value=.0001;gain.connect(audioCtx.destination);
+ gain.gain.setTargetAtTime(.22,audioCtx.currentTime,1.2);
+ function tone(freq,when,duration,volume,type='sine'){
+   const osc=audioCtx.createOscillator(),g=audioCtx.createGain();
+   osc.type=type;osc.frequency.setValueAtTime(freq,when);
+   g.gain.setValueAtTime(.0001,when);
+   g.gain.exponentialRampToValueAtTime(volume,when+.12);
+   g.gain.exponentialRampToValueAtTime(.0001,when+duration);
+   osc.connect(g);g.connect(gain);osc.start(when);osc.stop(when+duration+.04);
+   activeNodes.push(osc);
+ }
+ function step(){
+   if(!playing)return;
+   const t=audioCtx.currentTime;
+   const n=noteIndex%melody.length;
+   tone(melody[n],t,1.05,.12,'sine');
+   tone(melody[n]/2,t,.95,.045,'triangle');
+   if(n%3===0)tone(bass[Math.floor(n/3)%bass.length],t,2.1,.035,'sine');
+   noteIndex++;
+   sequenceTimer=setTimeout(step,620);
+ }
+ playing=true;step();document.getElementById('musicBtn').textContent='♫ Musiqini söndür';
+}
+function stopMusic(){
+ playing=false;clearTimeout(sequenceTimer);
+ if(gain&&audioCtx)gain.gain.setTargetAtTime(.0001,audioCtx.currentTime,.12);
+ activeNodes.forEach(o=>{try{o.stop(audioCtx.currentTime+.5)}catch(e){}});
+ activeNodes=[];document.getElementById('musicBtn').textContent='♫ Musiqini aç';
+}
+document.getElementById('musicBtn').addEventListener('click',()=>{if(playing)stopMusic();else startMusic()});
+</script>
+</body>
+</html>
